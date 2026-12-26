@@ -122,13 +122,13 @@ func RefreshSceneNode() -> void:
 	SceneChanged(sceneRoot)
 
 func FindSceneNode() -> Node:
-	var editorInterface = EditorPlugin.new().get_editor_interface()
-	var sceneRoot = editorInterface.get_edited_scene_root()
+	
+	var sceneRoot = EditorInterface.get_edited_scene_root()
 	var iterationcount: int = 300 #30 seconds of checking.
 	while sceneRoot == null && iterationcount > 0:
 		await get_tree().create_timer(0.1).timeout
 		iterationcount -= 1
-		sceneRoot = editorInterface.get_edited_scene_root()
+		sceneRoot = EditorInterface.get_edited_scene_root()
 	
 	return sceneRoot
 
