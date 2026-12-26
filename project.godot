@@ -14,9 +14,9 @@ compatibility/default_parent_skeleton_in_mesh_instance_3d=true
 
 [application]
 
-config/name="SunshineClouds2"
+config/name="Note Clouds GD"
 run/main_scene="uid://c1jy5gwigpsrl"
-config/features=PackedStringArray("4.6", "Forward Plus")
+config/features=PackedStringArray("4.8", "Forward Plus")
 config/icon="res://icon.svg"
 
 [dotnet]
